@@ -1,0 +1,61 @@
+{
+  "chain": "eip155:1",
+  "identity_registry": "0x0000000000000000000000000000000000000001",
+  "agents": [
+    {
+      "agent_id": 1,
+      "owner": "0x0000000000000000000000000000000000000002",
+      "agent_uri": "https://example.org/registration",
+      "registration": {
+        "type": "bad",
+        "name": "Sample",
+        "description": "Synthetic",
+        "image": "https://example.org/image",
+        "services": [],
+        "registrations": [
+          {
+            "agentId": 1,
+            "agentRegistry": "eip155:1:0x0000000000000000000000000000000000000001"
+          }
+        ],
+        "supportedTrust": [
+          "reputation"
+        ]
+      }
+    }
+  ],
+  "feedback": [
+    {
+      "agent_id": 1,
+      "client": "0x0000000000000000000000000000000000000003",
+      "index": 2,
+      "value": 100000000000000000000000000000000000000,
+      "value_decimals": 0
+    },
+    {
+      "agent_id": 1,
+      "client": "0x0000000000000000000000000000000000000003",
+      "index": 2,
+      "value": 0,
+      "value_decimals": 18
+    },
+    {
+      "agent_id": 1,
+      "client": "0x0000000000000000000000000000000000000003",
+      "index": 3,
+      "value": 0,
+      "value_decimals": 18
+    }
+  ],
+  "stated_summaries": [
+    {
+      "agent_id": 1,
+      "clients": [
+        "0x0000000000000000000000000000000000000003"
+      ],
+      "count": 3,
+      "summary_value": 0,
+      "summary_decimals": 18
+    }
+  ]
+}

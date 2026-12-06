@@ -1,0 +1,29 @@
+{
+  "chain": "eip155:1",
+  "identity_registry": "0x0000000000000000000000000000000000000001",
+  "agents": [
+    {
+      "agent_id": 1,
+      "owner": "0x0000000000000000000000000000000000000002",
+      "agent_uri": "https://example.org/registration",
+      "registration": {
+        "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+        "name": "Sample",
+        "description": "Synthetic",
+        "image": "https://example.org/image",
+        "services": [],
+        "registrations": [
+          {
+            "agentId": 1,
+            "agentRegistry": "eip155:1:0x0000000000000000000000000000000000000001"
+          }
+        ],
+        "supportedTrust": [
+          "reputation"
+        ]
+      }
+    }
+  ],
+  "feedback": [],
+  "stated_summaries": []
+}
